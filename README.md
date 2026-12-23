@@ -3,7 +3,7 @@
 ## Project Overview
 
 This project presents an interactive Power BI dashboard
-designed to analyse regional sales performance, profitability,
+designed to analyze regional sales performance, profitability,
 product sales, and customer purchasing channels.
 
 The dashboard provides actionable business insights
@@ -59,7 +59,7 @@ sales distribution across different regions.
 
 ## Dashboard Preview
 
-![Regional Sales Dashboard](dashboard.png)
+![Regional Sales Dashboard](Dashboard.png)
 
 ## Interactive Dashboard Features
 
@@ -84,7 +84,7 @@ The dashboard includes:
 
 ## Interactive Dashboard
 
-[View Interactive Power BI Dashboard](YOUR_POWER_BI_LINK)
+[View Interactive Power BI Dashboard](https://app.powerbi.com/groups/me/reports/fa7c5e37-cd39-4167-803d-a49ccd51de76/ReportSectione0f7b03570a302913383?experience=power-bi)
 
 ## Conclusion
 

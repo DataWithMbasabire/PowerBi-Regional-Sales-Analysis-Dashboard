@@ -94,3 +94,7 @@ business data into meaningful insights.
 By analyzing revenue, profitability, regional performance,
 and sales channels, the dashboard supports informed
 business decisions and performance monitoring.
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/protogene-mbasabire-46184a120/)

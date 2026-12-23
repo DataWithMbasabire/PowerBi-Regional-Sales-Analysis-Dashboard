@@ -1,6 +1,6 @@
 # Regional Sales Analysis | Power BI Dashboard
 
-## Project Overview
+## Project Overview 
 
 This project presents an interactive Power BI dashboard
 designed to analyze regional sales performance, profitability,

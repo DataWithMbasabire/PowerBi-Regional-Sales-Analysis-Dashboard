@@ -1,2 +1,96 @@
 # Regional Sales Performance Dashboard
-This interactive Power BI dashboard analyzes $109.81M in sales across six countries. The dashboard tracks revenue, costs, gross profit, product performance and sales channels. Key findings reveal that reseller sales contribute approximately 73% of total revenue, with a gross profit margin of 66.82%, compared with 41.15% for internet sales.
+
+## Project Overview
+
+This project presents an interactive Power BI dashboard
+designed to analyse regional sales performance, profitability,
+product sales, and customer purchasing channels.
+
+The dashboard provides actionable business insights
+to support data-driven decision-making.
+
+## Project Objectives
+
+- Analyse overall sales and profitability.
+- Compare Internet Sales and Reseller Sales.
+- Evaluate sales performance across different countries.
+- Identify top-performing products and categories.
+- Monitor yearly sales and gross profit trends.
+- Enable interactive exploration of business data.
+
+## Regional Analysis
+
+The dashboard provides sales analysis across six countries:
+
+- Australia
+- Canada
+- France
+- Germany
+- United Kingdom
+- United States
+
+An interactive geographical map helps vizualize
+sales distribution across different regions.
+
+## Key Business Insights
+
+### 1. Overall Profitability
+- Total sales reached $109.81M.
+- Gross profit amounted to $65.84M.
+- The business achieved a gross profit margin of 59.96%.
+
+### 2. Sales Channel Performance
+- Reseller Sales generated $80.45M in revenue.
+- Internet Sales contributed $29.36M.
+- Reseller Sales accounted for approximately 73%
+  of total revenue.
+- Reseller Sales achieved a higher profit margin
+  (66.82%) than Internet Sales (41.15%).
+
+### 3. Sales Trends
+- Sales and gross profit increased between 2010 and 2013.
+- The dashboard enables year-over-year comparisons
+  to evaluate historical performance.
+
+### 4. Product Performance
+- Product categories and subcategories can be analysed.
+- Individual product sales can be explored.
+- The dashboard helps identify revenue-generating products.
+
+## Dashboard Preview
+
+![Regional Sales Dashboard](dashboard.png)
+
+## Interactive Dashboard Features
+
+The dashboard includes:
+
+- Date range filtering
+- Country selection
+- Product category filtering
+- Product subcategory filtering
+- Interactive geographical sales map
+- Yearly sales and profit visualisations
+- Sales channel performance comparisons
+
+## Tools and Technologies
+
+- Power BI Desktop
+- Power BI Service
+- DAX (Data Analysis Expressions)
+- Power Query
+- Data Vizualization
+- Business Intelligence
+
+## Interactive Dashboard
+
+[View Interactive Power BI Dashboard](YOUR_POWER_BI_LINK)
+
+## Conclusion
+
+This project demonstrates how Power BI can transform
+business data into meaningful insights.
+
+By analyzing revenue, profitability, regional performance,
+and sales channels, the dashboard supports informed
+business decisions and performance monitoring.

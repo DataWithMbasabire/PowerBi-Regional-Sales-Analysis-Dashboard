@@ -59,7 +59,7 @@ sales distribution across different regions.
 
 ## Dashboard Preview
 
-![Regional Sales Dashboard](Dashboard.png)
+![Regional Sales Performance Dashboard](Dashboard.png)
 
 ## Interactive Dashboard Features
 
@@ -84,7 +84,7 @@ The dashboard includes:
 
 ## Interactive Dashboard
 
-[View Interactive Power BI Dashboard](https://app.powerbi.com/groups/me/reports/fa7c5e37-cd39-4167-803d-a49ccd51de76/ReportSectione0f7b03570a302913383?experience=power-bi)
+[View Regional Sales Performance Dashboard](https://app.powerbi.com/groups/me/reports/fa7c5e37-cd39-4167-803d-a49ccd51de76/ReportSectione0f7b03570a302913383?experience=power-bi)
 
 ## Conclusion
 

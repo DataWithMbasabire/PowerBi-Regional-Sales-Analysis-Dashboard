@@ -1,4 +1,4 @@
-# Regional Sales Performance Dashboard
+# Regional Sales Analysis | Power BI Dashboard
 
 ## Project Overview
 
@@ -59,7 +59,7 @@ sales distribution across different regions.
 
 ## Dashboard Preview
 
-![Regional Sales Performance Dashboard](Dashboard.png)
+![Regional Sales Analysis Dashboard](Dashboard.png)
 
 ## Interactive Dashboard Features
 
@@ -84,7 +84,7 @@ The dashboard includes:
 
 ## Interactive Dashboard
 
-[View Regional Sales Performance Dashboard](https://app.powerbi.com/groups/me/reports/fa7c5e37-cd39-4167-803d-a49ccd51de76/ReportSectione0f7b03570a302913383?experience=power-bi)
+[View Regional Sales Analysis Dashboard](https://app.powerbi.com/groups/me/reports/fa7c5e37-cd39-4167-803d-a49ccd51de76/ReportSectione0f7b03570a302913383?experience=power-bi)
 
 ## Conclusion
 

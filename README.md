@@ -70,7 +70,7 @@ The dashboard includes:
 - Product category filtering
 - Product subcategory filtering
 - Interactive geographical sales map
-- Yearly sales and profit visualisations
+- Yearly sales and profit vizualizations
 - Sales channel performance comparisons
 
 ## Tools and Technologies

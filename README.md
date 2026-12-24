@@ -1,4 +1,4 @@
-# Regional Sales Analysis | Power BI Dashboard
+# Regional Sales Analysis | Power BI Dashboard 
 
 ## Project Overview 
 
